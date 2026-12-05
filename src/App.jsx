@@ -389,12 +389,12 @@ const App = () => {
     setTimeout(() => setEmailCopied(false), 2000);
   };
 
-  const rotatingRoles = ['DEVELOPER', 'SPEAKER', 'CONTRIBUTOR'];
+  const rotatingRoles = ['CONTRIBUTOR', 'SPEAKER', 'DEVELOPER'];
   const rotatingRoleVariants = {
     enter: (direction) => ({
       opacity: 0,
-      y: direction === 'down' ? 30 : -30,
-      filter: 'blur(7px)',
+      y: direction === 'down' ? 18 : -18,
+      filter: 'blur(5px)',
     }),
     center: {
       opacity: 1,
@@ -403,8 +403,8 @@ const App = () => {
     },
     exit: (direction) => ({
       opacity: 0,
-      y: direction === 'down' ? -30 : 30,
-      filter: 'blur(7px)',
+      y: direction === 'down' ? -18 : 18,
+      filter: 'blur(5px)',
     }),
   };
 
@@ -636,19 +636,19 @@ const App = () => {
         {/* Hero Section */}
         <section ref={heroSectionRef} className='min-h-screen flex items-center justify-center pt-20 relative overflow-hidden'>
           <motion.div
-            className='w-full mx-auto flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-16'
+            className='w-full mx-auto flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-30'
             initial="hidden"
             animate={!loading ? "visible" : "hidden"}
             variants={cinematicContainer}
             transition={{ delay: 0.4 }}
           >
             <div className='outer'>
-              {/* Floating role text, 5px above the card on all screen sizes, shifted left on desktop */}
+              {/* Floating role text above the card */}
               <div
-                className={`absolute bottom-full right-4 md:right-[126px] mb-[5px] z-10 pointer-events-none select-none whitespace-nowrap transition-all duration-150 ${isScrolled ? 'opacity-0 translate-y-4 blur-sm' : 'opacity-100 translate-y-0 blur-0'}`}
+                className={`absolute bottom-full right-8 md:right-10 mb-[5px] z-10 pointer-events-none select-none whitespace-nowrap transition-all duration-150 ${isScrolled ? 'opacity-0 translate-y-4 blur-sm' : 'opacity-100 translate-y-0 blur-0'}`}
                 style={{ transitionTimingFunction: 'var(--scroll-transition-ease)' }}
               >
-                <div className='text-white font-black leading-none tracking-tight text-lg sm:text-xl md:text-2xl lg:text-3xl flex items-center'>
+                <div className='text-white font-black leading-none tracking-tight text-sm sm:text-base md:text-lg lg:text-xl flex items-center'>
                   <span className='text-black'>I'M  A</span>
                   <AnimatePresence mode="wait">
                     <motion.span
@@ -658,11 +658,7 @@ const App = () => {
                       initial="enter"
                       animate="center"
                       exit="exit"
-                      transition={{
-                        opacity: { duration: 0.05 },
-                        y: { duration: 0.28, ease: [0.22, 1, 0.36, 1] },
-                        filter: { duration: 0.1 },
-                      }}
+                      transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
                       className='text-white inline-block min-w-[12ch] ml-2'
                     >
                       {rotatingRoles[activeRoleIndex]}
@@ -679,7 +675,7 @@ const App = () => {
                 glareMaxOpacity={0.12}
                 glareColor="#3b82f6"
                 glarePosition="all"
-                className="card rounded-2xl"
+                className="card hero-intro-card rounded-2xl"
                 style={{ perspective: '1200px' }}
               >
                 <div className='ray'></div>
@@ -792,20 +788,20 @@ const App = () => {
                   <div className='dot'></div>
                   <motion.h2
                     variants={cinematicItem}
-                    className='text-4xl md:text-5xl lg:text-6xl font-[800] mb-6 leading-tight drop-shadow-lg'
+                    className='font-[800] leading-tight drop-shadow-lg'
                   >
                     <span className='text-white block'>RAJU</span>
                     <span className='text-red-500 block -mt-1'>PERUMALLA</span>
                   </motion.h2>
                   <motion.p
                     variants={cinematicItem}
-                    className='text-white/70 text-sm md:text-base lg:text-lg mb-8 leading-relaxed'
+                    className='text-white/70 leading-relaxed'
                   >
                     CSE’27 | AI Engineer & Full-Stack Developer | Python, Java, JS | SAP ABAP & BTP | GSA ’26 | 2nd Runner-Up @ Capgemini T4PF | SAP Innovation Marathon Finalist | Tech Creator (2.5K+)
                   </motion.p>
                   <motion.div
                     variants={cinematicItem}
-                    className='flex flex-wrap gap-4 justify-start mt-6'
+                    className='flex flex-wrap gap-3 justify-start mt-4'
                   >
                     <a href='#projects' className='button flex items-center justify-center'>
                       View Work
@@ -818,28 +814,20 @@ const App = () => {
               </Tilt>
             </div>
 
-            <div className='relative w-64 h-64 md:w-80 md:h-80 lg:w-[400px] lg:h-[400px] flex-shrink-0 group lg:-ml-16' style={{ perspective: '1200px' }}>
-              <div className='absolute inset-0 bg-gradient-to-br from-red-500/40 to-blue-500/40 rounded-full animate-pulse blur-3xl opacity-40 group-hover:from-red-500/60 group-hover:to-blue-600/60 group-hover:opacity-100 transition-all duration-500'></div>
+            <div className='relative h-64 md:h-80 lg:h-[480px] lg:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
               <FloatingLogos logos={[htmlLogo, cssLogo, jsLogo, reactLogo, dockerLogo, githubLogo, javaLogo, cppLogo, cloudLogo, dbLogo, nodeLogo, pythonLogo]} />
               <Tilt
                 tiltMaxAngleX={10}
                 tiltMaxAngleY={10}
                 scale={1.02}
                 speed={400}
-                glareEnable={true}
-                glareMaxOpacity={0.2}
-                glarePosition="all"
-                glareBorderRadius="50%"
-                className="w-full h-full rounded-full"
+                glareEnable={false}
+                className="w-full h-full"
               >
                 <img
                   src={myLogo}
                   alt="Raju Perumalla"
-                  className='relative w-full h-full object-cover rounded-full shadow-[0_20px_50px_rgba(0,0,0,0.5)] border border-white/10'
-                  style={{
-                    maskImage: 'radial-gradient(circle, black 65%, transparent 100%)',
-                    WebkitMaskImage: 'radial-gradient(circle, black 65%, transparent 100%)'
-                  }}
+                  className='relative w-full h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]'
                 />
               </Tilt>
             </div>
