@@ -634,7 +634,7 @@ const App = () => {
 
       <main className='w-full max-w-[1500px] mx-auto px-4 md:px-6 relative'>
         {/* Hero Section */}
-        <section ref={heroSectionRef} className='min-h-screen flex items-center justify-center pt-24 md:pt-48 2xl:pt-20 relative overflow-hidden'>
+        <section ref={heroSectionRef} className='min-h-screen flex items-center justify-center pt-32 md:pt-56 2xl:pt-20 relative overflow-hidden'>
           <motion.div
             className='w-full mx-auto flex flex-col 2xl:flex-row items-center justify-center gap-10 2xl:gap-24'
             initial="hidden"
