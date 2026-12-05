@@ -814,7 +814,7 @@ const App = () => {
               </Tilt>
             </div>
 
-            <div className='relative h-64 md:h-80 lg:h-[480px] 2xl:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
+            <div className='relative w-[96vw] max-w-[340px] md:w-[360px] md:max-w-none lg:w-[439px] lg:h-[480px] 2xl:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
               <FloatingLogos logos={[htmlLogo, cssLogo, jsLogo, reactLogo, dockerLogo, githubLogo, javaLogo, cppLogo, cloudLogo, dbLogo, nodeLogo, pythonLogo]} />
               <Tilt
                 tiltMaxAngleX={10}
