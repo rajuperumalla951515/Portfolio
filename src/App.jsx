@@ -642,7 +642,7 @@ const App = () => {
             variants={cinematicContainer}
             transition={{ delay: 0.4 }}
           >
-            <div className='outer'>
+            <div className='outer translate-x-2'>
               {/* Floating role text above the card */}
               <div
                 className={`absolute bottom-full right-8 md:right-10 mb-[5px] z-10 pointer-events-none select-none whitespace-nowrap transition-all duration-150 ${isScrolled ? 'opacity-0 translate-y-4 blur-sm' : 'opacity-100 translate-y-0 blur-0'}`}
