@@ -3,15 +3,21 @@
 
 .main-logo-font {
   font-family: 'ByteBounce', sans-serif !important;
-  font-size: 2.6rem !important;
+  font-size: clamp(3.5rem, 15vw, 4rem) !important;
   line-height: 1.1;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 768px) and (max-width: 1023px) {
   .main-logo-font {
-    font-size: 2.2rem !important;
+    font-size: 2.5rem !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main-logo-font {
+    font-size: clamp(3.25rem, 4.4vw, 4.4rem) !important;
   }
 }
 

@@ -634,7 +634,7 @@ const App = () => {
 
       <main className='w-full max-w-[1500px] mx-auto px-4 md:px-6 relative'>
         {/* Hero Section */}
-        <section ref={heroSectionRef} className='min-h-screen flex items-center justify-center pt-20 relative overflow-hidden'>
+        <section ref={heroSectionRef} className='min-h-screen flex items-center justify-center pt-24 md:pt-48 2xl:pt-20 relative overflow-hidden'>
           <motion.div
             className='w-full mx-auto flex flex-col 2xl:flex-row items-center justify-center gap-10 2xl:gap-24'
             initial="hidden"
@@ -814,7 +814,7 @@ const App = () => {
               </Tilt>
             </div>
 
-            <div className='relative w-[96vw] max-w-[340px] md:w-[360px] md:max-w-none lg:w-[439px] lg:h-[480px] 2xl:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
+            <div className='relative w-[90vw] max-w-[380px] md:w-[400px] md:max-w-none lg:w-[439px] lg:h-[480px] 2xl:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
               <FloatingLogos logos={[htmlLogo, cssLogo, jsLogo, reactLogo, dockerLogo, githubLogo, javaLogo, cppLogo, cloudLogo, dbLogo, nodeLogo, pythonLogo]} />
               <Tilt
                 tiltMaxAngleX={10}
