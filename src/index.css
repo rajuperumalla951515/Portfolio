@@ -4,6 +4,7 @@
 .main-logo-font {
   font-family: 'ByteBounce', sans-serif !important;
   font-size: 2.6rem !important;
+  line-height: 1.1;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -254,13 +255,13 @@ body {
   display: flex;
   align-items: center;
   gap: 15px;
-  padding: 0.35rem 1rem;
+  padding: 0.125rem 1rem;
 }
 
 @media (min-width: 768px) {
   .glass-content {
     gap: 20px;
-    padding: 0.5rem 1.5rem;
+    padding: 0.25rem 1.5rem;
   }
 }
 
@@ -277,7 +278,7 @@ body {
   text-decoration: none;
   font-size: 1.05rem;
   font-weight: 500;
-  padding: 0.5rem 1.25rem;
+  padding: 0.375rem 1.25rem;
   border-radius: 0.75rem;
   position: relative;
   transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
@@ -624,6 +625,13 @@ body {
   position: relative;
 }
 
+@media (min-width: 1280px) {
+  .outer {
+    width: fit-content;
+    flex: 0 0 auto;
+  }
+}
+
 .dot {
   width: 5px;
   aspect-ratio: 1;
@@ -663,10 +671,9 @@ body {
 
 .card {
   z-index: 1;
-  width: 900px;
-  /* increased width per user request */
+  width: 950px;
   max-width: 95%;
-  height: auto;
+  height: 400px;
   border-radius: 12px;
   border: 1px solid rgba(255, 255, 255, 0.06);
   /* Stronger glassy background for more presence */
@@ -679,16 +686,42 @@ body {
   position: relative;
   flex-direction: column;
   color: #fff;
-  padding: 2.5rem 1.5rem;
-  gap: 1.25rem;
-  min-height: 360px;
+  padding: 1rem 0.75rem;
+  gap: 1rem;
+  min-height: 200px;
   overflow: hidden;
 }
 
 @media (min-width: 768px) {
   .card {
-    padding: 3rem 4rem;
+    padding: 1.25rem 1.5rem;
   }
+}
+
+.hero-intro-card {
+  padding: 1.75rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .hero-intro-card {
+    padding: 2rem 2.25rem;
+  }
+}
+
+.hero-intro-card h2 {
+  font-size: clamp(3.25rem, 4.4vw, 4.25rem);
+  margin-bottom: 1rem;
+}
+
+.hero-intro-card p {
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  margin-bottom: 1rem;
+}
+
+.hero-intro-card .button {
+  min-width: 96px;
+  padding: 8px 12px;
+  font-size: 1rem;
 }
 
 .ray {
