@@ -642,7 +642,7 @@ const App = () => {
             variants={cinematicContainer}
             transition={{ delay: 0.4 }}
           >
-            <div className='outer'>
+            <div className='outer translate-x-2'>
               {/* Floating role text above the card */}
               <div
                 className={`absolute bottom-full right-8 md:right-10 mb-[5px] z-10 pointer-events-none select-none whitespace-nowrap transition-all duration-150 ${isScrolled ? 'opacity-0 translate-y-4 blur-sm' : 'opacity-100 translate-y-0 blur-0'}`}
@@ -814,7 +814,7 @@ const App = () => {
               </Tilt>
             </div>
 
-            <div className='relative h-64 md:h-80 lg:h-[480px] 2xl:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
+            <div className='relative w-[96vw] max-w-[340px] md:w-[360px] md:max-w-none lg:w-[439px] lg:h-[480px] 2xl:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
               <FloatingLogos logos={[htmlLogo, cssLogo, jsLogo, reactLogo, dockerLogo, githubLogo, javaLogo, cppLogo, cloudLogo, dbLogo, nodeLogo, pythonLogo]} />
               <Tilt
                 tiltMaxAngleX={10}

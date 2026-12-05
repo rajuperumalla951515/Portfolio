@@ -671,7 +671,7 @@ body {
 
 .card {
   z-index: 1;
-  width: 950px;
+  width: 900px;
   max-width: 95%;
   height: 400px;
   border-radius: 12px;
@@ -730,7 +730,6 @@ body {
     max-width: 100%;
     height: auto;
     min-height: 400px;
-    overflow: visible;
     padding: 1.25rem 1rem;
   }
 
