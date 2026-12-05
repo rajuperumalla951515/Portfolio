@@ -636,7 +636,7 @@ const App = () => {
         {/* Hero Section */}
         <section ref={heroSectionRef} className='min-h-screen flex items-center justify-center pt-20 relative overflow-hidden'>
           <motion.div
-            className='w-full mx-auto flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-30'
+            className='w-full mx-auto flex flex-col 2xl:flex-row items-center justify-center gap-10 2xl:gap-24'
             initial="hidden"
             animate={!loading ? "visible" : "hidden"}
             variants={cinematicContainer}
@@ -814,7 +814,7 @@ const App = () => {
               </Tilt>
             </div>
 
-            <div className='relative h-64 md:h-80 lg:h-[480px] lg:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
+            <div className='relative h-64 md:h-80 lg:h-[480px] 2xl:-translate-x-4 aspect-[32/35] flex-shrink-0 group' style={{ perspective: '1200px' }}>
               <FloatingLogos logos={[htmlLogo, cssLogo, jsLogo, reactLogo, dockerLogo, githubLogo, javaLogo, cppLogo, cloudLogo, dbLogo, nodeLogo, pythonLogo]} />
               <Tilt
                 tiltMaxAngleX={10}
